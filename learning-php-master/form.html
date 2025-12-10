@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form action="" id="myform">
+            <h1>Đăng Kí Tài Khoản</h1>
+            <div>
+                <label for="hoten">ho va ten</label>
+                <input type="text" name="hoten" placeholder="nhap ten" id="hoten">
+            </div>
+            <div>
+                <label for="email">nhap email</label>
+                <input type="email" name="email" placeholder="nhap email" id ="email">
+            </div>
+            <div>
+                <label for="chontinh">chon tinh</label>
+                <select name="chontinh" id="chontinh">
+                     <option value="">-- Chọn tỉnh --</option>
+        <option value="hanoi">Hà Nội</option>
+        <option value="danang">Đà Nẵng</option>
+        <option value="thanhhoa">Thanh Hoa</option>
+        
+                </select>
+                <div style="margin-top: 10px;">
+    <label for="ghichu">Ghi chú:</label><br>
+    <textarea id="ghichu" name="ghichu" rows="4" cols="40" placeholder="Nhập ghi chú tại đây..."></textarea>
+</div>
+            </div>
+            <button type="submit" class="btn">dang ky</button>
+        </form>
+        <script>
+            document.getElementById("myform").addEventListener("submit", function(event){
+                event.preventDefault(); // không reload trang
+
+                // Lấy dữ liệu form
+                let data = {
+                    hoten: document.getElementById("hoten").value,
+                    email: document.getElementById("email").value,
+                    chontinh: document.getElementById("chontinh").value,
+                    ghichu: document.getElementById("ghichu").value
+                };
+
+                // In ra console
+                console.log("Dữ liệu form:", data);
+            });
+        </script>
+    </div>
+</body>
+</html>

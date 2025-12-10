@@ -3,15 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ví dụ về html</title>
+    <title>ví dụ về html & css</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 25px;
+        line-height: 1.6;
+        background-color: rgb(21, 24, 24);
+    }
+    h1,h2,h3 {
+        color: beige;
+    }
+    hr{
+        margin: 20px 0;
+    }
+     /* Link */
+        a {
+            text-decoration: none;
+            color: antiquewhite;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+          a:hover {
+            color: red;
+        }
 
+        /* List kiểu circle */
+        .circle-list {
+            list-style-type: circle;
+        }
+
+        /* Bảng */
+        table {
+            border-collapse: collapse;
+            width: 350px;
+            margin-top: 15px;
+            background: white;
+        }
+
+        th {
+            background-color: blanchedalmond;
+            padding: 10px;
+        }
+  td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+        p {
+            color: #d6336c; /* hồng đậm */
+        }
+
+        li {
+            color: #b69e6e; /* xanh dương */
+        }
+
+        dt {
+            color: #198754; /* xanh lá */
+        }
+
+        td {
+            color: #6f42c1; /* tím */
+        }
+
+</style>
     <h1> sử dụng entity Name và entity Number</h1>
    
 </head>
 <hr noshade="">
 <body>
-   đây là dấu nhỏ hơn dùng entity name : &lt;
-   <p>đây là dấu nháy đôi dùng entity name : &quot;</p>
+   <p>đây là dấu nhỏ hơn dùng entity name : &lt;</p>
+   <p> đây là dấu nháy đôi dùng entity name : &quot;</p>
    <p> biểu tượng mũi tên phải : &rarr;</p>
    <p> đây là dấu &reg;</p>
    <p> đây là dấu &quaternions; dùng trong entity Number</p>
@@ -21,7 +86,7 @@
 <body>
     <p><u> Bài 4: </u></p>
     <h1><u> Danh sách  các việc cần làm tối nay:</u></h1>
-    <ul>
+    <ul class="circle-list">
         <li> đi ngủ</li>
         <li> học bài</li>
         <li> livetream</li>
@@ -50,7 +115,18 @@
     <a href="https://www.facebook.com/">fb</a>
     <a href="https://chatgpt.com/">chatgpt</a>
     <table border="1">
-       
+        <tr>
+            <th>STT</th>
+            <th>Trang Web</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Facebook</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>ChatGPT</td>
+        </tr>
     </table>
 
    
